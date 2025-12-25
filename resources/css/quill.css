@@ -1,0 +1,87 @@
+.quill-no-border .ql-container.ql-snow {
+    border: none !important;
+}
+
+.quill-no-border .ql-toolbar.ql-snow {
+    border: none !important;
+}
+
+.ql-container {
+    border: none !important;
+    min-height: 400px;
+}
+
+.ql-toolbar.ql-snow {
+    padding: 8px 12px !important;
+    border-top: none !important;
+    border-left: none !important;
+    border-right: none !important;
+    border-bottom: 1px solid #e5e7eb !important;
+}
+
+.ql-editor {
+    min-height: 400px;
+    padding: 16px !important;
+}
+
+/* Apply font for dropdown options */
+.ql-picker.ql-font .ql-picker-label[data-value="times-new-roman"]::before,
+.ql-picker.ql-font .ql-picker-item[data-value="times-new-roman"]::before {
+    content: "Times New Roman" !important;
+    font-family: "Times New Roman", serif;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    width: calc(100% - 10px);
+}
+
+.ql-picker.ql-font .ql-picker-label[data-value="arial"]::before,
+.ql-picker.ql-font .ql-picker-item[data-value="arial"]::before {
+    content: "Arial" !important;
+    font-family: Arial, sans-serif;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    width: calc(100% - 10px);
+}
+
+.ql-picker.ql-font .ql-picker-label[data-value="calibri"]::before,
+.ql-picker.ql-font .ql-picker-item[data-value="calibri"]::before {
+    content: "Calibri" !important;
+    font-family: Calibri, sans-serif;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    width: calc(100% - 10px);
+}
+
+.ql-picker.ql-font .ql-picker-label[data-value="georgia"]::before,
+.ql-picker.ql-font .ql-picker-item[data-value="georgia"]::before {
+    content: "Georgia" !important;
+    font-family: Georgia, serif;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    width: calc(100% - 10px);
+}
+
+/* Apply actual font inside editor */
+.ql-font-times-new-roman {
+    font-family: "Times New Roman", serif !important;
+}
+
+.ql-font-arial {
+    font-family: Arial, sans-serif !important;
+}
+
+.ql-font-calibri {
+    font-family: Calibri, sans-serif !important;
+}
+
+.ql-font-georgia {
+    font-family: Georgia, serif !important;
+}
+
+.ql-editor {
+    font-family: "Times New Roman", serif !important;
+}

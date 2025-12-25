@@ -1,0 +1,27 @@
+Integrasi Quill Editor dengan Variabel Dinamis ketika tambah suket
+> short text, long text [OK]
+
+Buat crud
+> choice option [OK]
+> otoritas [OK]
+
+tambah pilihan tanggal untuk tipe variabel OK
+Integrasi Quill Editor dengan Variabel Dinamis OK
+> choice option, otoritas, tanggal OK
+Suket belum sinkron dengan template (Indentasi) OK
+Tambah opsi view template OK
+
+REVISI
+Tambah nomor surat, dan qr jadi variabel dinamis OK
+Tambahkan nomor surat dan qr sesuai template di qr OK
+Tambahkan modal untuk hapus data suket OK
+Tambah fitur edit untuk suket OK
+Buat menu cetak suket dengan qr OK
+Buat fitur duplikat template OK
+Tambah form pencarian berdasarkan nomor unik surat di qr, jika di dapatkan langungkan masuk di show OK
+Buat Request masing-masing controller ok
+Buat request dan service untuk footer ok
+Integrasi footer ke suket ok
+
+Buat crud User
+Integrasi dengan GMC token
